@@ -1,0 +1,5 @@
+principle_amount=int(input("Enetr the principle amount = "))
+rate =int(input("Enetr the rate = "))
+time = int(input("Enetr the time = "))
+simple_intrest=(principle_amount*rate*time)
+print("simple_intrest = " , simple_intrest)

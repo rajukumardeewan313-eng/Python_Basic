@@ -1,0 +1,1 @@
+print("data","Science","Mentorship","By","The","Campus","X",sep="-")

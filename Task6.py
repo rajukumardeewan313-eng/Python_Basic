@@ -1,0 +1,9 @@
+heads=int(input('Enetr heads'))
+legs=int(input('Enetr legs'))
+# d=dogs
+# l=legs
+# head= dogs+Chikens
+dogs=(legs-heads*2)//2 #-> (12-4*2)//2->4//2->2---->Dogs
+chikens=heads-dogs  #3->        (4-2)----->2------->Chikens
+print('Dogs = ',dogs)
+print('Chikens = ',chikens)
